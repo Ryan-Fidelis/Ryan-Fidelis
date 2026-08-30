@@ -1,13 +1,14 @@
-### About Me
+# About Me
+I am a student  of Artificial Intelligence deeply focused on understanding the fundamentals of the field. Before I even started thinking about entering the programming field, I was studing industrial mechanics, the three years studing that area teached me about consistency and efficiency, one of the biggest traits I acquired is the love for solving math related problemns.
 
-My professional journey began in industrial mechanics, where I developed sharp logical reasoning and the ability to deconstruct complex problems to understand how they work under the hood. Since high school, I have believed that Artificial Intelligence is the most powerful tool we have for solving complex problems today, and that is exactly what I study and build every day.
+In my hands-on projects, I don't want just use the AI (for that I would be studing Promp Engineering); I have a desire to understand how they run. Whether I'm manipulating data with Pandas, managing relational databases with SQL Server, or implementing LLMs and building neural networks, I focus heavily on the underlying architecture and linear algebra. Deeply understanding these foundations is what allows me to write more efficient and generalist.
 
-Currently in my second semester of the **Artificial Intelligence Technology** program at Senac, I am diving deep into the fundamentals of the field. In my hands-on projects, I use Python not just for data manipulation with Pandas and NumPy, but to build neural networks from scratch. Deeply understanding linear algebra and the underlying architecture of these models is what allows me to write better, more efficient code.
+## My core focus:
 
-**What I bring from my background in mechanics:**
-*   Diagnostic reasoning
-*   Focus on continuous improvement
-*   Teamwork skills
-*   Systemic mindset
+**AI & Machine Learning:** Building, training, and understanding models from the ground up.
 
-I am currently seeking my first opportunity (internship or junior position) in **Software Development, Data, or AI**, where I can combine my strong analytical foundation with my programming skills.
+**Data & Backend:** Solid foundation in Python, data manipulation, and database management.
+
+**Mindset:** Diagnostic reasoning with a focus on long-term, maintainable systems.
+
+I am currently seeking my first opportunity (internship or junior position) in Software Development, Data, or AI, where I can combine my analytical background with my programming skills to build things that last.
